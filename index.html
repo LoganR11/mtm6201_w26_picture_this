@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Picture This!</title>
+  <link rel="stylesheet" href="style.css">
+  <link src="images/museum-land-960.jpg">
+</head>
+<body>
+  <header class="header">
+    <div class="title">
+      <h1>Picture This!</h1>
+      <h4>My Really Cool Blog Post</h4>
+    </div>
+
+    <!-- Responsive image setup -->
+    <picture>
+
+      <!-- Square images for 960px and up -->
+      <source
+        media="(min-width: 960px)"
+        srcset="
+          images/museum-square-480.jpg 480w,
+          images/museum-square-640.jpg 640w,
+          images/museum-square-800.jpg 800w,
+          images/museum-square-960.jpg 960w,
+          images/museum-square-1280.jpg 1280w,
+          images/museum-square-1600.jpg 1600w
+        "
+        sizes="50vw">
+
+      <!-- Landscape images for below 960px -->
+      <img
+        src="images/museum-land-960.jpg"
+        srcset="
+          images/museum-land-320.jpg 320w,
+          images/museum-land-640.jpg 640w,
+          images/museum-land-960.jpg 960w,
+          images/museum-land-1440.jpg 1440w,
+          images/museum-land-1920.jpg 1920w
+        "
+        sizes="100vw"
+        alt="Museum interior with paintings">
+
+    </picture>
+
+  </header>
+</body>
+</html>
